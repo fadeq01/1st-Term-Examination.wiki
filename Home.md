@@ -1,4 +1,3 @@
-Welcome to the 1st-Term-Examination wiki!
 COMPREHENSION PASSAGE
 BAYODE MARTINS
 	My name is Bayode Martins. I was born in Lagos eight years ago. My brothers are Ladi and Olumide. Ladi is two years older than Olumide who is five years old. I have no sister.
